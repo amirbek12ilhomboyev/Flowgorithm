@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="17"/>
+        <attribute name="authors" value="IT Park Bogot 11"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-04 12:41:44 "/>
+        <attribute name="created" value="SVQgUGFyayBCb2dvdCAxMTtERVNLVE9QLVZUM0hNVk07MjAyNi0xMC0zMDsiMDE6Mzk6MjcgIjszNTYz"/>
+        <attribute name="edited" value="SVQgUGFyayBCb2dvdCAxMTtERVNLVE9QLVZUM0hNVk07MjAyNi0xMS0wNDsiMTI6NDE6NDQgIjsyOzM2Njg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, d" type="Integer" array="False" size=""/>
+            <output expression="&quot;a  ni kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;b  ni kiriting&quot;" newline="True"/>
+            <input variable="b"/>
+            <output expression="&quot;d  ni kiriting&quot;" newline="True"/>
+            <input variable="d"/>
+            <if expression="a &lt; b and b &lt; d">
+                <then>
+                    <assign variable="a" expression="a * 2"/>
+                    <assign variable="b" expression="b * 2"/>
+                    <assign variable="d" expression="d * 2"/>
+                </then>
+                <else>
+                    <assign variable="a" expression="a/2"/>
+                    <assign variable="b" expression="b/2"/>
+                    <assign variable="d" expression="d/2"/>
+                </else>
+            </if>
+            <output expression="&quot;a=&quot; &amp; a &amp; &quot; b=&quot; &amp; b &amp; &quot; d=&quot; &amp; d" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="19"/>
+        <attribute name="authors" value="IT Park Bogot 11"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-02 12:41:53 "/>
+        <attribute name="created" value="SVQgUGFyayBCb2dvdCAxMTtERVNLVE9QLVZUM0hNVk07MjAyNi0xMS0wMjsiMTI6MzI6NTUgIjszNTU5"/>
+        <attribute name="edited" value="SVQgUGFyayBCb2dvdCAxMTtERVNLVE9QLVZUM0hNVk07MjAyNi0xMS0wMjsiMTI6NDE6NTMgIjsxOzM2NjU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, d, e" type="Integer" array="False" size=""/>
+            <output expression="&quot;a ni kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;b ni kiriting&quot;" newline="True"/>
+            <input variable="b"/>
+            <output expression="&quot;d ni kiriting&quot;" newline="True"/>
+            <input variable="d"/>
+            <output expression="&quot;e ni kiriting&quot;" newline="True"/>
+            <input variable="e"/>
+            <if expression="(a &gt;= b and a &lt;= d and a &gt;=e) or (a &lt;= b and a &gt;= d and a &gt;=e)">
+                <then>
+                    <output expression="&quot;a b e va d orasida&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;a b e va d orasida emas&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
